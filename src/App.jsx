@@ -4,6 +4,7 @@ import './App.css'
 import Home from './Home'
 import DocumentPage from './DocumentPage'
 import { useEffect } from 'react';
+import ChunkingPage from './ChunkingPage'
 
 function App() {
   const navigate = useNavigate();
@@ -13,6 +14,7 @@ function App() {
       <Routes>
         <Route path='/' element={<Home/>}/>
         <Route path={'/pdfpage'} element={<DocumentPage/>}/>
+        <Route path={'/chunking'} element={<ChunkingPage />}/>
       </Routes>      
     </>
   )
